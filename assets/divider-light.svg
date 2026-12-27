@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="100%" fill="none">
+  <style>
+    @keyframes scanDot {
+      0% { cx: 40; opacity: 0; }
+      10% { opacity: 1; }
+      90% { opacity: 1; }
+      100% { cx: 1160; opacity: 0; }
+    }
+    .tracer { animation: scanDot 5.5s ease-in-out infinite; }
+  </style>
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="#dfd9cc" stroke-width="1"/>
+  <path d="M 550 14 Q 575 4, 600 14 T 650 14" stroke="#a85638" stroke-width="1.6" fill="none"/>
+  <circle cx="40" cy="14" r="3.2" fill="#a85638" class="tracer"/>
+</svg>
